@@ -1,0 +1,83 @@
+[en]
+WAIT = You must wait until the round starts!
+IMMUME = You now have immunity!
+ALREADY = You're already immune!
+REMAINING = You have %d seconds of immunity remaining.
+EXPIRED = You're no longer immune.
+
+[es]
+WAIT = Debes esperar hasta el comienzo de la ronda!
+IMMUME = Ahora tienes inmunidad!
+ALREADY = Ya eres inmune!
+REMAINING = Te quedan %d segundos de inmunidad.
+EXPIRED = Ya no eres inmune.
+
+[nl]
+WAIT = Je moet wachten tot de ronde start!
+IMMUME = Je bent nu immuum!
+ALREADY = Je bent reeds immuum!
+REMAINING = Je bent nog %d seconden immuum, dan niet meer.
+EXPIRED = Je bent niet meer immuum.
+
+[sv]
+WAIT = Du maste v'a'nta till rundan har startat!
+IMMUME = Du har immunitet nu!
+ALREADY = Du 'a'r redan immun!
+REMAINING = Du har %d sekunder av immunitet kvar.
+EXPIRED = Du 'a'r ej immun l'a'ngre.
+
+[de]
+WAIT = Du musst warten bis die Runde startet!
+IMMUME = Du hast nun Immunitaet!
+ALREADY = Du bist bereits immun!
+REMAINING = Es bleiben Dir noch %d Sekunden der Immunitaet.
+EXPIRED = Du bist nicht laenger immun.
+
+[ro]
+WAIT = Trebuie sa astepti pana incepe runda!
+IMMUME = Acum ai imunitate!
+ALREADY = Esti deja imun!
+REMAINING = Ti-au mai ramas %d secunde de imunitate.
+EXPIRED = Nu mai esti imun.
+
+[sk]
+WAIT = Musis pockat kym nezacne kolo!
+IMMUME = Teraz mas imunitu!
+ALREADY = Uz imunny si!
+REMAINING = Ostava ti %d sec imunity.
+EXPIRED = Uz nie si imunny.
+
+[no]
+WAIT = Du mA vente til runden begynner!
+IMMUME = Du har nA immunitet!
+ALREADY = Du er allerede immun!
+REMAINING = Du har %d sekunder igjen av immuniteten.
+EXPIRED = Du er ikke immun lengre.
+
+[bp]
+WAIT = Tem de esperar ate um novo round comecar!
+IMMUME = Voce tem imunidade!
+ALREADY = Voce ja esta com imunidade!
+REMAINING = Tem %d segundos de imunidade restantes.
+EXPIRED = Voce ja nao esta imune.
+
+[pl]
+WAIT = Musisz poczekac, az zacznie sie runda!
+IMMUME = Masz immunitet!
+ALREADY = Juz masz immunitet!
+REMAINING = Pozostalo %d sekund do konca immunitetu.
+EXPIRED = Juz nie masz immunitetu.
+
+[lt]
+WAIT = Jus turite palaukti, kol prasides raundas!
+IMMUME = Jus dabar turite imuniteta!
+ALREADY = Jus jau esate atsparus!
+REMAINING = Jus turite %d imuniteto sekundziu.
+EXPIRED = Jus nebesate atsparus.
+
+[bg]
+WAIT = Trqbva da iz4akate da zapo4ne runda!
+IMMUME = Sega ima6 imunizaciq!
+ALREADY = Ve4e ima imunizaciq!
+REMAINING = Ima6 %d sekundi do kraq na imunizaciqta.
+EXPIRED = Ve4e ne si imuniziran. 

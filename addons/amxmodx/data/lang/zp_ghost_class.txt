@@ -1,0 +1,7 @@
+[en]
+CLASS_INFORMATION = !g[PGL-Zombie] !yYour ability to: !teamInvisible !yActivating the button: !g"G"
+CLASS_SKILL_READY = !g[PGL-Zombie] !yYour ability !gis ready! Press ( G ) 
+CLASS_SKILL_END = !g[PGL-Zombie] !ySkill Cooldown. Wait %i seconds
+CLASS_SKILL = !g[PGL-Zombie] !yYou are invisible!
+CLASS_SKILL_USE = Invisible : %i
+CLASS_SKILL_TIME = Ability CoolDown: %i

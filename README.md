@@ -1,2 +1,1 @@
-# zp-pgl-zm
-
+Old school Zombie Plague mode that is called PGL-Zombie famous among Romanian community

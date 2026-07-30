@@ -1,0 +1,18 @@
+[ro]
+ITEM_DM_ANTIDOT = Ai gasit Antidot
+ITEM_DM_INFECT = Ai gasit T-Virus
+ITEM_DM_HEALTH_UP = Ai gasit Viata
+ITEM_DM_HEALTH_DOWN = Ai pierdut Viata
+ITEM_DM_AMMOPACKS_UP = Ai primit un mic bonus Bonus
+ITEM_DM_AMMOPACKS_DOWN = Ai pierdut un mic Bonus
+ITEM_DM_GRAVITY = Ti-a scazut Gravitatea
+ITEM_DM_NIGHTVISION = Ai gasit un dispozitiv night vision
+ITEM_DM_ARMOR_UP = Ai gasit Armura
+ITEM_DM_ARMOR_DOWN = Ai pierdut Armura
+ITEM_DM_BRIGHTLIGHT = Esti mai stralucitor 
+ITEM_DM_GRENADES = Ai gasit un pachet de grenade
+ITEM_DM_SG550 = Ai gasit SG550
+ITEM_DM_G3SG1 = Ai gasit G3SG1
+ITEM_DM_M249 = Ai gasit M249
+ITEM_DM_AWP = Ai gasit AWP
+ITEM_DM_NO = Cutie goala

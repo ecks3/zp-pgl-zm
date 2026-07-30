@@ -1,0 +1,37 @@
+[en]
+ITEM_DM_ANTIDOT = You have found Antidote
+ITEM_DM_INFECT = You have found T-Virus
+ITEM_DM_HEALTH_UP = You have found Health
+ITEM_DM_HEALTH_DOWN = You lost Health
+ITEM_DM_AMMOPACKS_UP = You got a little Bonus
+ITEM_DM_AMMOPACKS_DOWN = You have lost a little Bonus
+ITEM_DM_GRAVITY = Have you decreased Gravity
+ITEM_DM_NIGHTVISION = You have found a night vision device
+ITEM_DM_ARMOR_UP = You have found Armor
+ITEM_DM_ARMOR_DOWN = You have lost Armor
+ITEM_DM_BRIGHTLIGHT = You got a Bright Glow
+ITEM_DM_GRENADES = You have found a set of Grenades
+ITEM_DM_SG550 = You have found SG550
+ITEM_DM_G3SG1 = You have found G3SG1
+ITEM_DM_M249 = You have found M249
+ITEM_DM_AWP = You have found AWP
+ITEM_DM_NO = Empty box
+
+[ru]
+ITEM_DM_ANTIDOT = Вы нашли антидот
+ITEM_DM_INFECT = Вы нашли T-Virus
+ITEM_DM_HEALTH_UP = Вы нашли доп. здоровье
+ITEM_DM_HEALTH_DOWN = Вы потеряли здоровье
+ITEM_DM_AMMOPACKS_UP = Вы получили немного бонусов
+ITEM_DM_AMMOPACKS_DOWN = Вы потеряли немного бонусов
+ITEM_DM_GRAVITY = У вас уменьшилась гравитация
+ITEM_DM_NIGHTVISION = Вы нашли прибор ночного видения
+ITEM_DM_ARMOR_UP = Вы нашли бронежелет
+ITEM_DM_ARMOR_DOWN = Вы потеряли бронежелет
+ITEM_DM_BRIGHTLIGHT = Вы получили яркое свечение
+ITEM_DM_GRENADES = Вы нашли комплект гранат
+ITEM_DM_SG550 = Вы нашли SG550
+ITEM_DM_G3SG1 = Вы нашли G3SG1
+ITEM_DM_M249 = Вы нашли M249
+ITEM_DM_AWP = Вы нашли AWP
+ITEM_DM_NO = Коробка пуста

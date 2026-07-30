@@ -1,0 +1,11 @@
+[en]
+COUNTDOWN_MSG = "Infection on %i"
+
+[de]
+COUNTDOWN_MSG = "Infectie op %i"
+
+[es]
+COUNTDOWN_MSG = "Infección en %i"
+
+[fr]
+COUNTDOWN_MSG = "Infection à %i"

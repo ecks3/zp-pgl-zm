@@ -1,0 +1,4 @@
+[en]
+LEADER = !g[Resident] !yLiderul este !g%s !ycu !g%d Ammo!y.
+NO_PLAYERS = !g[Resident] !yNu sunt jucatori conectati.
+MORE_LEADERS = !g[Resident] !yExista mai mult de un jucator cu aceleasi ammo, aici nu este niciun lider.
